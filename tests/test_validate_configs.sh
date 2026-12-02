@@ -7,7 +7,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 BIN="${ROOT_DIR}/bin/convergence"
-AGW_IMAGE="${AGW_IMAGE:-cr.agentgateway.dev/agentgateway:v1.6.0}"
+AGW_IMAGE="${AGW_IMAGE:-cr.agentgateway.dev/agentgateway:v1.8.1}"
 ENGINE="${ENGINE:-$(command -v docker >/dev/null 2>&1 && echo docker || echo podman)}"
 
 [ -x "$BIN" ] || (cd "$ROOT_DIR" && make build)

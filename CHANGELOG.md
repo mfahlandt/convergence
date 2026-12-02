@@ -17,6 +17,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Bump pinned agentgateway image to `v1.8.1` (`cr.agentgateway.dev/agentgateway:v1.8.1@sha256:d6298255637ec9712b02287d7eb097dc419dd2093b0946567714b51838b9b695`), up from `v1.6.0`: includes the fix that retries request bodies above 64 KiB (agentgateway#4140). Every rendered config variant passes `--validate-only` against it. None of the v1.7/v1.8 breaking changes (Bedrock native endpoints, default user from JWT email, model `passthrough`) touches the config convergence renders.
 - `config <client> --gateway-url` now also reads the local `models.yaml` passthrough names (previously only without the flag), so `config paseo` lists them for a remote gateway. Keep the local file matching the gateway.
 - Documentation: `README.md` is now a short index; details moved to `docs/` pages (installation, quickstart, models, clients, cli, operations, insights, skills, system-prompt, security). Corrected the Continue config path (`~/.continue/config.yaml`), the `config` default gateway URL (`http://localhost:<port>`), the `doctor` check list, `oh-my-opencode` behavior (does not edit `omo.jsonc`) and missing flags in the CLI reference; removed a non-existent `logs/` directory from the file list.
 

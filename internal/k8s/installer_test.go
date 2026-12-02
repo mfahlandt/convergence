@@ -35,7 +35,7 @@ func TestRenderManifestsCopilot(t *testing.T) {
 	if !strings.Contains(manifests, "stand-in.convergence-test.svc.cluster.local:9101") {
 		t.Errorf("manifests missing stand-in extProc")
 	}
-	if !strings.Contains(manifests, "image: cr.agentgateway.dev/agentgateway:v1.6.0") {
+	if !strings.Contains(manifests, "image: cr.agentgateway.dev/agentgateway:v1.8.1") {
 		t.Errorf("manifests missing agentgateway image")
 	}
 }

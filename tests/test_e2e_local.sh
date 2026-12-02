@@ -9,7 +9,7 @@ ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 BIN="${ROOT_DIR}/bin/convergence"
 STUB_PY="${SCRIPT_DIR}/stub-upstream/stub.py"
 STUB_IMAGE="${STUB_IMAGE:-docker.io/library/python:3.12-alpine}"
-AGW_IMAGE="cr.agentgateway.dev/agentgateway:v1.6.0"
+AGW_IMAGE="cr.agentgateway.dev/agentgateway:v1.8.1"
 SKILLSPECTOR_IMAGE="localhost/convergence-skillspector:v2.13.4"   # DefaultImage in internal/skillscan
 SKILLSPECTOR_COMMIT="54824463814a0be01360792523ec7245a69190fc"    # SourceCommit in internal/skillscan
 GW=3000; STANDIN=9102; PINBALL=9201; STATS=15020   # fixed by the compose template
